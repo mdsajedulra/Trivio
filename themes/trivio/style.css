@@ -1,0 +1,14 @@
+/*
+Theme Name: Trivio
+Theme URI: https://triviobd.com
+Author: Trivio
+Description: Fast, hand-coded WooCommerce theme for Trivio: pre-order and ready-stock shopping in Bangladesh. No page builder, no jQuery on catalogue pages.
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 8.1
+WC requires at least: 9.0
+Text Domain: trivio
+License: Proprietary
+*/
+
+/* Styles live in assets/css/main.css (enqueued in inc/setup.php). */

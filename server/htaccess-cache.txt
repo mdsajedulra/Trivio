@@ -1,0 +1,7 @@
+# BEGIN Trivio cache
+<IfModule mod_headers.c>
+<FilesMatch "\.(css|js|woff2|webp|avif|jpg|jpeg|png|svg|gif|ico)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>
+# END Trivio cache
