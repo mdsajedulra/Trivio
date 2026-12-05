@@ -195,7 +195,7 @@ if ( $trivio_wc ) :
 						<h2 class="section__title">Ready to ship</h2>
 						<p class="section__sub">In our warehouse now. Delivered in <?php echo esc_html( (string) trivio_opt( 'instock_days' ) ); ?>.</p>
 					</div>
-					<a class="section__more" href="<?php echo esc_url( add_query_arg( 'stock', 'ready', $trivio_shop ) ); ?>">View all <?php echo trivio_icon( 'arrow', 18 ); // phpcs:ignore ?></a>
+					<a class="section__more" href="<?php echo esc_url( add_query_arg( 'stock', 'ready', $trivio_shop ) ); ?>" aria-label="View all ready stock products">View all <?php echo trivio_icon( 'arrow', 18 ); // phpcs:ignore ?></a>
 				</div>
 				<?php trivio_product_grid( $trivio_ready ); ?>
 			</div>
@@ -258,7 +258,7 @@ if ( $trivio_wc ) :
 			<div class="wrap">
 				<div class="section__head">
 					<h2 class="section__title"><?php echo esc_html( $trivio_term->name ); ?></h2>
-					<a class="section__more" href="<?php echo esc_url( get_term_link( $trivio_term ) ); ?>">View all <?php echo trivio_icon( 'arrow', 18 ); // phpcs:ignore ?></a>
+					<a class="section__more" href="<?php echo esc_url( get_term_link( $trivio_term ) ); ?>" aria-label="<?php echo esc_attr( 'View all ' . strtolower( $trivio_term->name ) ); ?>">View all <?php echo trivio_icon( 'arrow', 18 ); // phpcs:ignore ?></a>
 				</div>
 				<div class="rail"><?php trivio_product_grid( $trivio_items ); ?></div>
 			</div>

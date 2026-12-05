@@ -23,7 +23,7 @@
 	--ready: #0E9F8E;
 	--ready-text: #0B6F64;
 	--road-blue: #4356D6;
-	--wa: #1FA855;
+	--wa: #14833F;
 	--danger: #B42318;
 	--on-night: #E9ECF3;
 	--on-night-2: rgba(233, 236, 243, .68);
@@ -96,7 +96,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.08; font-weigh
 .btn--line { background: var(--surface); color: var(--ink); border-color: var(--line-2); }
 .btn--line:hover { border-color: var(--ink); background: var(--surface); }
 .btn--wa { background: var(--wa); color: #fff; border-color: var(--wa); }
-.btn--wa:hover { background: #178a45; }
+.btn--wa:hover { background: #0F6E35; border-color: #0F6E35; }
 .btn[disabled], .btn.disabled, .button.disabled, .button:disabled { opacity: .45; cursor: not-allowed; box-shadow: none; }
 .btn.is-loading, .card__quick.is-loading { opacity: .7; pointer-events: none; }
 
@@ -368,7 +368,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.08; font-weigh
 .stat { display: flex; flex-direction: column; gap: 6px; padding: clamp(28px, 4vw, 48px) 20px; border-left: 1px solid var(--line-2); }
 .stat:first-child { border-left: 0; padding-left: 0; }
 .stat__num { font-family: var(--font-display); font-weight: 700; font-size: clamp(34px, 4.4vw, 64px); line-height: 1; letter-spacing: -.05em; color: var(--ink); }
-.stat:first-child .stat__num { color: var(--accent); }
+.stat:first-child .stat__num { color: #C9650F; }
 .stat__label { color: var(--muted); font-size: 15px; }
 
 /* Reviews */
